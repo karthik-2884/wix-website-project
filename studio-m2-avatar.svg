@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&amp;display=swap');
+    .m2 { font-family: Fraunces, Georgia, serif; font-size: 78px; font-weight: 500; fill: #F5F0E8; }
+    .two { fill: #B08D57; }
+  </style>
+  <circle cx="200" cy="200" r="200" fill="#20362B"/>
+  <path d="M125 320 L125 185 A75 75 0 0 1 275 185 L275 320" fill="none" stroke="#B08D57" stroke-width="5"/>
+  <text class="m2" x="140.8" y="278">M</text>
+  <text class="m2 two" x="212.0" y="278">2</text>
+</svg>

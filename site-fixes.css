@@ -1,0 +1,8 @@
+.site-nav.dark .site-logo{position:absolute;left:50%;top:4px;transform:translateX(-50%);width:300px;height:260px;padding:0;background:transparent;border:0}.site-nav.dark .site-logo img{width:100%;height:100%;object-fit:contain;content:url('studio-m2-stacked.svg');filter:drop-shadow(0 1px 3px rgba(0,0,0,.7))}
+.site-nav.dark:before{content:'○  f  ◇';position:absolute;left:clamp(24px,3.6vw,56px);top:50%;transform:translateY(-50%);color:var(--ivory);font-size:.62rem;letter-spacing:.24em}
+.editorial-hero{min-height:100svh;padding:118px clamp(24px,3.6vw,56px) 40px;background:#4a3c36}
+.hero-frame{position:relative;inset:auto;z-index:0;width:100%;height:calc(100svh - 158px);min-height:560px;margin:0;padding:0;border:0;background:none}
+.hero-frame:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(36,29,26,.72),rgba(36,29,26,.12) 70%),linear-gradient(0deg,rgba(36,29,26,.7),transparent 55%)}
+.hero-frame img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;content:url('hero-mid-century-dining.png')}
+.editorial-hero-copy{left:50%;bottom:58px;width:min(92%,900px);transform:translateX(-50%);z-index:2;text-align:center}.editorial-hero-copy .eyebrow{margin-bottom:8px}.editorial-hero-copy .lede{display:none}.editorial-hero h1{font-size:clamp(2.5rem,4vw,4rem)}
+@media(max-width:800px){.site-nav.dark .site-logo{top:6px;width:240px;height:205px}.site-nav.dark:before{left:18px}.editorial-hero{min-height:100svh;padding:105px 18px 24px}.hero-frame{height:calc(100svh - 129px);min-height:520px}.editorial-hero-copy{bottom:38px}.editorial-hero h1{font-size:clamp(2.2rem,10vw,3.4rem)}}
